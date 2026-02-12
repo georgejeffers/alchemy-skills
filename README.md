@@ -1,66 +1,41 @@
 # alchemy-skills
 
-Claude Code skills for [Alchemy](https://github.com/alchemyrun/alchemy) - a TypeScript-native Infrastructure-as-Code framework.
+Claude Code skills for [Alchemy](https://github.com/alchemyrun/alchemy) — a TypeScript-native Infrastructure-as-Code framework.
 
 ## Skills
 
-### resource-provider
+### alchemy
 
-A structured workflow for creating and maintaining Alchemy resource providers. Covers the full lifecycle:
+Comprehensive knowledge of Alchemy's APIs, patterns, and conventions. Covers:
 
-- Researching provider APIs
-- Implementing resources with proper lifecycle management
-- Writing tests with CRUD verification
-- Creating documentation pages
-- Building getting-started guides
-- Scaffolding example projects
+- Setting up projects and `alchemy.run.ts`
+- Deploying Cloudflare Workers, KV, R2, Queues, D1, and more
+- Bindings, secrets, and dev mode
+- Framework adapters (Vite, Astro, React Router, SvelteKit, Nuxt, TanStack Start)
+- Creating custom resources with proper lifecycle management
+- Writing tests and documentation
 
 ## Installation
 
-### Via skills CLI
-
-```bash
-npx skills add <owner>/alchemy-skills --skill resource-provider
 ```
-
-### Manual installation
-
-Copy the `skills/resource-provider/` directory to your Claude Code skills directory:
-
-```bash
-cp -r skills/resource-provider/ ~/.claude/skills/resource-provider/
-```
-
-Or symlink for development:
-
-```bash
-ln -s $(pwd)/skills/resource-provider ~/.claude/skills/resource-provider
-```
-
-## Usage
-
-The skill triggers automatically when working on Alchemy provider code, or invoke it explicitly:
-
-```
-/resource-provider
+npx skills add georgejeffers/alchemy-skills --skill alchemy
 ```
 
 ## Structure
 
 ```
 skills/
-  resource-provider/
-    SKILL.md                      # Core workflow (7-phase orchestrator)
+  alchemy/
+    SKILL.md                      # Core skill definition
     references/
       alchemy-concepts.md         # Alchemy core concepts (apps, stages, scopes, phases, secrets, state, bindings, CLI, dev mode, profiles, framework adapters, all 20+ providers)
-      resource-patterns.md        # Implementation patterns (17 sections)
-      test-patterns.md            # Test conventions (15 sections)
-      doc-patterns.md             # Documentation templates (10 sections)
+      resource-patterns.md        # Implementation patterns
+      test-patterns.md            # Test conventions
+      doc-patterns.md             # Documentation templates
       checklist.md                # Completeness verification
 ```
 
 ## Links
 
-- [Alchemy](https://alchemy.run) - The Alchemy IaC framework
-- [Agent Skills](https://agentskills.io) - Open standard for AI agent skills
-- [skills.sh](https://skills.sh) - Skill registry
+- [Alchemy](https://alchemy.run) — The Alchemy IaC framework
+- [Alchemy GitHub](https://github.com/alchemyrun/alchemy)
