@@ -1,0 +1,19 @@
+{
+  "name": "@alchemy-run/skills",
+  "version": "1.0.0",
+  "description": "Claude Code skills for Alchemy - TypeScript-native Infrastructure-as-Code",
+  "repository": {
+    "url": "https://github.com/georgejeffers/alchemy-skills"
+  },
+  "keywords": [
+    "alchemy",
+    "infrastructure-as-code",
+    "typescript",
+    "cloudflare",
+    "workers",
+    "claude-code",
+    "agent-skills",
+    "iac"
+  ],
+  "license": "MIT"
+}

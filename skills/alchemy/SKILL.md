@@ -7,6 +7,8 @@ description: >-
   databases, KV, R2, queues, use bindings and secrets, set up dev mode, use
   framework adapters (Vite, Astro, React Router, SvelteKit, Nuxt, TanStack
   Start), create custom resources, or work with any Alchemy provider.
+metadata:
+  tags: alchemy, infrastructure-as-code, typescript, cloudflare, workers, kv, r2, d1, queues, iac, deploy
 ---
 
 # Alchemy
